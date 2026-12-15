@@ -1,0 +1,31 @@
+{
+    "id": "d416f223-37a0-447c-865e-12bc22b24d25",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "d416f223-37a0-447c-865e-12bc22b24d25",
+    "children": [
+        "b5a76eb4-f492-4429-89e9-a948e5c94a67",
+        "7acd820e-b6cb-4a69-bbff-4c530dfe26e1",
+        "cc00ec9d-a948-44c9-a3f3-d6b4d60fd77d",
+        "e9f078b5-d4fd-401c-822f-038ba35c6107",
+        "34cf8a15-2397-447e-abf2-3b48dc8cf9aa",
+        "75fb24f1-adc2-4470-84c6-0443b5e974f3",
+        "45d04be6-0d18-4952-bf88-9637ac786777",
+        "f0afe92e-bb76-4d1f-84f5-ddd1d3a8bc55",
+        "426fb369-2b2a-4ad9-80dd-653894b768c7",
+        "d568a454-efad-4d0b-8620-c16b89338dd1",
+        "1397d639-9c76-48c7-a007-e02c3ff77942",
+        "cc9ecc83-4554-4711-99e3-30bd467965ba",
+        "6d69bf39-ed9a-4976-82df-24c641143026",
+        "0f8fc300-4e3a-44a7-8bea-a0f6ba462bad",
+        "10611efc-4f7a-40c4-9e50-752c4ff9f52f",
+        "ec8a75ce-7497-4ffa-8391-cfa9df6c2e55",
+        "91dde057-484d-4269-83c8-1815cdf28d9a",
+        "eb2059b5-7c57-49f1-98e3-64a06298828e",
+        "71f44716-0e6b-40bc-a29f-2522c82a82a1"
+    ],
+    "filterType": "GMObject",
+    "folderName": "plants",
+    "isDefaultView": false,
+    "localisedFolderName": ""
+}

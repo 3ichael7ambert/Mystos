@@ -1,0 +1,309 @@
+Converting GML script: ${project_dir}\scripts\vstick_set_frontsprite\vstick_set_frontsprite.gml
+Converted description /// @description vstick_set_frontsprite(id,sprite)/// @param id
+/// @param sprite
+
+Converting GML script: ${project_dir}\scripts\vstick_get_frontsprite\vstick_get_frontsprite.gml
+Converted description /// @description vstick_get_frontsprite(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_set_backsprite\vstick_set_backsprite.gml
+Converted description /// @description vstick_set_backsprite(id,sprite)/// @param id
+/// @param sprite
+
+Converting GML script: ${project_dir}\scripts\vstick_get_backsprite\vstick_get_backsprite.gml
+Converted description /// @description vstick_get_backsprite(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_get_active\vstick_get_active.gml
+Converted description /// @description vstick_get_active(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_set_active\vstick_set_active.gml
+Converted description /// @description vstick_set_active(id,active)/// @param id
+/// @param active
+
+Converting GML script: ${project_dir}\scripts\vstick_set_radius\vstick_set_radius.gml
+Converted description /// @description vstick_set_radius(id,r);/// @param id
+/// @param r
+
+Converting GML script: ${project_dir}\scripts\vstick_get_radius\vstick_get_radius.gml
+Converted description /// @description vstick_get_radius(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_set_y\vstick_set_y.gml
+Converted description /// @description vstick_set_y(id,y);/// @param id
+/// @param y
+
+Converting GML script: ${project_dir}\scripts\vstick_get_y\vstick_get_y.gml
+Converted description /// @description vstick_get_y(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_set_x\vstick_set_x.gml
+Converted description /// @description vstick_set_x(id,x);/// @param id
+/// @param x
+
+Converting GML script: ${project_dir}\scripts\vstick_get_x\vstick_get_x.gml
+Converted description /// @description vstick_get_x(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_get_yaxis\vstick_get_yaxis.gml
+Converted description /// @description vstick_get_yaxis(id) /// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_get_xaxis\vstick_get_xaxis.gml
+Converted description /// @description vstick_get_xaxis(id) /// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_get_direction\vstick_get_direction.gml
+Converted description /// @description vstick_get_direction(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_get_deviation\vstick_get_deviation.gml
+Converted description /// @description vstick_get_deviation(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_check\vstick_check.gml
+Converted description /// @description vstick_check(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_check_pressed\vstick_check_pressed.gml
+Converted description /// @description vstick_check_pressed(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_check_released\vstick_check_released.gml
+Converted description /// @description vstick_check_released(id)/// @param id
+
+Converting GML script: ${project_dir}\scripts\vstick_draw\vstick_draw.gml
+Converted description /// @description vstick_draw(vstick_id)/// @param vstick_id
+
+Converting GML script: ${project_dir}\scripts\vstick_step\vstick_step.gml
+Converted description /// @description vstick_step(vstick_id)/// @param vstick_id
+
+Converting GML script: ${project_dir}\scripts\vstick_init\vstick_init.gml
+Converted description /// @description vstick_init(stick_id,x,y,r,square_calculation,backsprite,frontsprite)/// @param stick_id
+/// @param x
+/// @param y
+/// @param r
+/// @param square_calculation
+/// @param backsprite
+/// @param frontsprite
+
+Converting GML script: ${project_dir}\scripts\scr_view_zoom\scr_view_zoom.gml
+Converted builtin - line 18: view_xview[view] += offx/2 -> __view_set( e__VW.XView, view, __view_get( e__VW.XView, view ) + (offx/2) )
+Converted builtin - line 23: view_xview[view] -= offx/2 -> __view_set( e__VW.XView, view, __view_get( e__VW.XView, view ) - (offx/2) )
+Converted builtin - line 19: view_yview[view] += offy/2 -> __view_set( e__VW.YView, view, __view_get( e__VW.YView, view ) + (offy/2) )
+Converted builtin - line 24: view_yview[view] -= offy/2 -> __view_set( e__VW.YView, view, __view_get( e__VW.YView, view ) - (offy/2) )
+Converted builtin - line 5: view_wview[view] -> __view_get( e__VW.WView, view )
+Converted builtin - line 6: view_wview[view] -> __view_get( e__VW.WView, view )
+Converted builtin - line 9: view_wview[view] -> __view_get( e__VW.WView, view )
+Converted builtin - line 9: view_wview[view] -> __view_get( e__VW.WView, view )
+Converted builtin - line 13: view_wview[view] *= amount -> __view_set( e__VW.WView, view, __view_get( e__VW.WView, view ) * (amount) )
+Converted builtin - line 10: view_hview[view] -> __view_get( e__VW.HView, view )
+Converted builtin - line 10: view_hview[view] -> __view_get( e__VW.HView, view )
+Converted builtin - line 14: view_hview[view] *= amount -> __view_set( e__VW.HView, view, __view_get( e__VW.HView, view ) * (amount) )
+Converted description /// @description scr view zoom
+
+Converting GML script: ${project_dir}\objects\obj_Controller\Alarm_1.gml
+Converted description /// @description Spawn barrels
+
+Converting GML script: ${project_dir}\objects\obj_joysticks\Create_0.gml
+Converted builtin - line 9: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 11: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 16: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 17: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 8: view_wview[0]=1280 -> __view_set( e__VW.WView, 0, 1280 )
+Converted builtin - line 12: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 16: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 17: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 9: view_hview[0]=__view_get( e__VW.WView, 0 )/aspect_r -> __view_set( e__VW.HView, 0, __view_get( e__VW.WView, 0 )/aspect_r )
+Converted builtin - line 11: view_wport[0]=__view_get( e__VW.WView, 0 -> __view_set( e__VW.WPort, 0, __view_get( e__VW.WView, 0 )
+Converted builtin - line 12: view_hport[0]=__view_get( e__VW.HView, 0 -> __view_set( e__VW.HPort, 0, __view_get( e__VW.HView, 0 )
+
+Converting GML script: ${project_dir}\objects\o_hbar\Draw_0.gml
+Converted builtin - line 1: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 2: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 3: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 1: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 2: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 3: view_yview[0] -> __view_get( e__VW.YView, 0 )
+
+Converting GML script: ${project_dir}\objects\cont_view\Step_0.gml
+Converted builtin - line 19: view_wview[view] -> __view_get( e__VW.WView, view )
+Converted builtin - line 21: view_angle[angle] -> __view_get( e__VW.Angle, angle )
+
+Converting GML script: ${project_dir}\objects\o_minus\Step_2.gml
+Converted builtin - line 1: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 2: view_yview[0] -> __view_get( e__VW.YView, 0 )
+
+Converting GML script: ${project_dir}\objects\o_plus\Step_2.gml
+Converted builtin - line 1: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 2: view_yview[0] -> __view_get( e__VW.YView, 0 )
+
+Converting GML script: ${project_dir}\objects\o_plus\Draw_0.gml
+Converted builtin - line 3: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 4: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 3: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 4: view_yview -> __view_get( e__VW.YView, 0 )
+
+Converting GML script: ${project_dir}\objects\o_no_use\Step_0.gml
+Converted builtin - line 1: view_wport[0] = 1280+choose(random(50), random(50 -> __view_set( e__VW.WPort, 0, 1280+choose(random(50), random(50 )
+Converted builtin - line 2: view_hport[0] = 720+choose(random(50), random(50 -> __view_set( e__VW.HPort, 0, 720+choose(random(50), random(50 )
+
+Converting GML script: ${project_dir}\objects\obj_Player\Alarm_1.gml
+Converted description /// @description Blood alarm
+
+Converting GML script: ${project_dir}\objects\obj_Player\Alarm_0.gml
+Converted description /// @description Can shoot alarm
+
+Converting GML script: ${project_dir}\objects\obj_Player\Step_2.gml
+Converted description /// @description Shoot
+
+Converting GML script: ${project_dir}\objects\obj_Player\Step_0.gml
+Converted builtin - line 91: view_xview[0] += choose(random(shake), random(-shake -> __view_set( e__VW.XView, 0, __view_get( e__VW.XView, 0 ) + (choose(random(shake), random(-shake) )
+Converted builtin - line 92: view_yview[0] += choose(random(shake), random(-shake -> __view_set( e__VW.YView, 0, __view_get( e__VW.YView, 0 ) + (choose(random(shake), random(-shake) )
+
+Converting GML script: ${project_dir}\objects\obj_Player\Collision_8b8c9c12-6e4d-4069-ae4d-133d5204e936.gml
+Converted description /// @description Collision checks
+
+Converting GML script: ${project_dir}\objects\obj_Player\Mouse_57.gml
+Converted description /// @description Shoot grenade
+
+Converting GML script: ${project_dir}\objects\obj_Player\Mouse_51.gml
+Converted description /// @description Grenade timer
+
+Converting GML script: ${project_dir}\objects\obj_Player\Other_0.gml
+Converted description /// @description Room loop
+
+Converting GML script: ${project_dir}\objects\obj_Shadow_Surface\Draw_0.gml
+Converted builtin - line 7: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 7: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: ${project_dir}\objects\obj_Decal_Surface\Draw_0.gml
+Converted builtin - line 21: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 21: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: ${project_dir}\objects\obj_Effects_Surface\Draw_0.gml
+Converted builtin - line 3: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 3: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: ${project_dir}\objects\objWaterOverlay\Draw_0.gml
+Converted builtin - line 13: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 54: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 77: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 13: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 55: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 77: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 6: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 54: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 6: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 55: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: ${project_dir}\objects\light_surface2\Create_0.gml
+Converted builtin - line 7: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 9: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 14: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 15: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 6: view_wview[0]=1280 -> __view_set( e__VW.WView, 0, 1280 )
+Converted builtin - line 10: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 14: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 15: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description surface and aspect ratio
+Converted builtin - line 7: view_hview[0]=__view_get( e__VW.WView, 0 )/aspect_r -> __view_set( e__VW.HView, 0, __view_get( e__VW.WView, 0 )/aspect_r )
+Converted builtin - line 9: view_wport[0]=__view_get( e__VW.WView, 0 -> __view_set( e__VW.WPort, 0, __view_get( e__VW.WView, 0 )
+Converted builtin - line 10: view_hport[0]=__view_get( e__VW.HView, 0 -> __view_set( e__VW.HPort, 0, __view_get( e__VW.HView, 0 )
+
+Converting GML script: ${project_dir}\objects\objBloomOverlay\Destroy_0.gml
+Converted builtin - line 2: view_surface_id[0] = -1 -> __view_set( e__VW.SurfaceID, 0, -1 )
+
+Converting GML script: ${project_dir}\objects\objBloomOverlay\Draw_0.gml
+Converted builtin - line 37: view_xview[1] -> __view_get( e__VW.XView, 1 )
+Converted builtin - line 37: view_yview[1] -> __view_get( e__VW.YView, 1 )
+Converted builtin - line 7: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 12: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 7: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 12: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 9: view_surface_id[0] = _screenSurface -> __view_set( e__VW.SurfaceID, 0, _screenSurface )
+
+Converting GML script: ${project_dir}\objects\obj_bush_laeves\Draw_0.gml
+Converted builtin - line 1: view_xview[view_current] -> __view_get( e__VW.XView, view_current )
+Converted builtin - line 2: view_yview[view_current] -> __view_get( e__VW.YView, view_current )
+Converted builtin - line 3: view_wview[view_current] -> __view_get( e__VW.WView, view_current )
+Converted builtin - line 4: view_hview[view_current] -> __view_get( e__VW.HView, view_current )
+
+Converting GML script: ${project_dir}\objects\o_gunBG\Step_2.gml
+Converted builtin - line 1: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 2: view_yview[0] -> __view_get( e__VW.YView, 0 )
+
+Converting GML script: ${project_dir}\objects\o_reload\Create_0.gml
+Converted builtin - line 9: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 11: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 16: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 17: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 8: view_wview[0]=1280 -> __view_set( e__VW.WView, 0, 1280 )
+Converted builtin - line 12: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 16: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 17: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 9: view_hview[0]=__view_get( e__VW.WView, 0 )/aspect_r -> __view_set( e__VW.HView, 0, __view_get( e__VW.WView, 0 )/aspect_r )
+Converted builtin - line 11: view_wport[0]=__view_get( e__VW.WView, 0 -> __view_set( e__VW.WPort, 0, __view_get( e__VW.WView, 0 )
+Converted builtin - line 12: view_hport[0]=__view_get( e__VW.HView, 0 -> __view_set( e__VW.HPort, 0, __view_get( e__VW.HView, 0 )
+
+macOS icon ${options_dir}\mac\icons\icon512.png written out as 32-bit
+Windows NSIS Installer Script has been set to default due to changes in GameMaker Studio 2
+Converting GML script: ${project_dir}\rooms\rm_home\RoomCreationCode.gml
+Converted builtin - line 24: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 19: view_wview[0] = floor(view_width1 -> __view_set( e__VW.WView, 0, floor(view_width1 )
+Converted builtin - line 29: view_wview = 1280 -> __view_set( e__VW.WView, 0, 1280 )
+Converted builtin - line 24: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 20: view_hview[0] = floor(view_height1 -> __view_set( e__VW.HView, 0, floor(view_height1 )
+Converted builtin - line 30: view_hview = 720 -> __view_set( e__VW.HView, 0, 720 )
+Converted builtin - line 21: view_wport[0] = max_w -> __view_set( e__VW.WPort, 0, max_w )
+Converted builtin - line 31: view_wport = 1280 -> __view_set( e__VW.WPort, 0, 1280 )
+Converted builtin - line 22: view_hport[0] = max_h -> __view_set( e__VW.HPort, 0, max_h )
+Converted builtin - line 32: view_hport = 720 -> __view_set( e__VW.HPort, 0, 720 )
+
+Converting GML script: ${project_dir}\rooms\rm_map\RoomCreationCode.gml
+Converted builtin - line 21: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 16: view_wview[0] = floor(view_width1 -> __view_set( e__VW.WView, 0, floor(view_width1 )
+Converted builtin - line 26: view_wview = 1280 -> __view_set( e__VW.WView, 0, 1280 )
+Converted builtin - line 21: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 17: view_hview[0] = floor(view_height1 -> __view_set( e__VW.HView, 0, floor(view_height1 )
+Converted builtin - line 27: view_hview = 720 -> __view_set( e__VW.HView, 0, 720 )
+Converted builtin - line 18: view_wport[0] = max_w -> __view_set( e__VW.WPort, 0, max_w )
+Converted builtin - line 28: view_wport = 1280 -> __view_set( e__VW.WPort, 0, 1280 )
+Converted builtin - line 19: view_hport[0] = max_h -> __view_set( e__VW.HPort, 0, max_h )
+Converted builtin - line 29: view_hport = 720 -> __view_set( e__VW.HPort, 0, 720 )
+
+Converting GML script: ${project_dir}\rooms\room1\RoomCreationCode.gml
+Converted builtin - line 23: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 18: view_wview[0] = floor(view_width1 -> __view_set( e__VW.WView, 0, floor(view_width1 )
+Converted builtin - line 28: view_wview = 1280 -> __view_set( e__VW.WView, 0, 1280 )
+Converted builtin - line 23: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 19: view_hview[0] = floor(view_height1 -> __view_set( e__VW.HView, 0, floor(view_height1 )
+Converted builtin - line 29: view_hview = 720 -> __view_set( e__VW.HView, 0, 720 )
+Converted builtin - line 20: view_wport[0] = max_w -> __view_set( e__VW.WPort, 0, max_w )
+Converted builtin - line 30: view_wport = 1280 -> __view_set( e__VW.WPort, 0, 1280 )
+Converted builtin - line 21: view_hport[0] = max_h -> __view_set( e__VW.HPort, 0, max_h )
+Converted builtin - line 31: view_hport = 720 -> __view_set( e__VW.HPort, 0, 720 )
+Converted description /// @description /instance_create(0, 0, objWaterOverlay);/// @param 0
+/// @param  0
+/// @param  objWaterOverlay
+
+Missing audiogroup for sound: 'snd_Footsteps' - setting to default audio group
+Missing audiogroup for sound: 'snd_Casing_Pistol' - setting to default audio group
+Missing audiogroup for sound: 'snd_GunShoot_Pistol' - setting to default audio group
+Missing audiogroup for sound: 'snd_Ricochet' - setting to default audio group
+Missing audiogroup for sound: 'snd_Blood_1' - setting to default audio group
+Missing audiogroup for sound: 'snd_Blood_2' - setting to default audio group
+Missing audiogroup for sound: 'snd_Blood_3' - setting to default audio group
+Missing audiogroup for sound: 'snd_Bones' - setting to default audio group
+Missing audiogroup for sound: 'snd_Bones_Fall' - setting to default audio group
+Missing audiogroup for sound: 'snd_Explosion_Huge' - setting to default audio group
+Missing audiogroup for sound: 'snd_Barrel_Hit' - setting to default audio group
+Missing audiogroup for sound: 'snd_Barrel_Spawn' - setting to default audio group
+Missing audiogroup for sound: 'snd_Explosion_Grenade' - setting to default audio group
+Missing audiogroup for sound: 'snd_swarm' - setting to default audio group
+Missing audiogroup for sound: 'snd_bggameplay' - setting to default audio group
+Missing audiogroup for sound: 'snd_button' - setting to default audio group
+Missing audiogroup for sound: 'snd_gunreload' - setting to default audio group
+Game speed set to 60
+Added compatibility script 'action/action_restart_game.gml'
+Added compatibility script 'draw/draw_set_blend_mode.gml'
+Added compatibility script 'draw/draw_set_blend_mode_ext.gml'
+Added compatibility script 'instance/instance_create.gml'
+Added compatibility script 'object/object_get_depth.gml'
+Added compatibility script 'sound/sound_stop.gml'
+Added compatibility script 'view/__view_get.gml'
+Added compatibility script 'view/__view_set.gml'
+Added compatibility script 'view/__view_set_internal.gml'
+Added compatibility script 'action/__init_action.gml'
+Added compatibility script 'view/__init_view.gml'
+Added compatibility script '__init_global.gml'
+Added compatibility script '__global_object_depths.gml'
