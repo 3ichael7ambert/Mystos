@@ -1,0 +1,4 @@
+# Mythos / Avalanca
+The 2019 GameMaker project remains at the repository root. The DLC folder contains the new three-region encounter script, valley shader, and converted sprite resources. The original assets come from this game. The module relies on Avalanca's rider catalog, session manager and shared platform code in the private companion project. Build the linked Windows executable from that project's overhaul/afterglow branch. Keep data.win, options.ini, avalanca_catalog.json and the two platform libraries alongside Mythos.exe in the Mythos subdirectory.
+
+The entry screen selects the rider with Q and E. Enter starts the expedition. T opens the journal. Move with WASD, aim and cast with the left mouse button, and dash with Shift or right click. Clear the Fen and Orchard, then defeat the winged unicorn queen. The journal contains eight persistent Mythos goals. Save data and the local player profile are shared with Avalanca.
